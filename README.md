@@ -8,6 +8,7 @@ I'll show step-by-step here anyways, as it took myself some friction to learn as
 On the last option, there should be "Additional boards manager URL". There should also be a button to the right, which looks confusingly like a copy action button, click on it.
 
 You should be prompted with a window. Add the two following lines in:
+
 https://adafruit.github.io/arduino-board-index/package_adafruit_index.json
 
 https://raw.githubusercontent.com/pdcook/nRFMicro-Arduino-Core/main/package_nRFMicro_index.json
